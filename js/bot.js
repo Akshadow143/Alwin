@@ -51,9 +51,9 @@ document.addEventListener("DOMContentLoaded", () => {
             reply: "Alwin works with <strong>HTML, CSS, JavaScript, Kotlin, Jetpack Compose, Flutter, Firebase, Supabase, WebRTC, Git/GitHub, and Gemini API</strong>."
         },
         {
-            keys: ["contact", "email", "github", "location", "hire"],
-            reply: "Reach out to Alwin:<br>📧 <a href='mailto:allwina060@gmail.com'>allwina060@gmail.com</a><br>🐙 <a href='https://github.com/Akshadow143' target='_blank' rel='noopener noreferrer'>github.com/Akshadow143</a><br>📍 Tiruppur, Tamil Nadu, India"
-        }
+    keys: ["contact", "email", "github", "linkedin", "location", "hire"],
+    reply: "Reach out to Alwin:<br>📧 <a href='mailto:allwina060@gmail.com'>allwina060@gmail.com</a><br>🐙 <a href='https://github.com/Akshadow143' target='_blank' rel='noopener noreferrer'>github.com/Akshadow143</a><br>💼 <a href='https://in.linkedin.com/in/alwin-dison-r-245772371' target='_blank' rel='noopener noreferrer'>LinkedIn Profile</a><br>📍 Tiruppur, Tamil Nadu, India"
+}
     ];
 
     function addMessage(text, sender = "bot") {
