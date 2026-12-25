@@ -86,7 +86,7 @@
 
                     <!-- Mini Stats -->
                     <div class="hero-stats" style="display:flex; gap:1.5rem; margin-top:2rem; flex-wrap:wrap; font-family:'JetBrains Mono', monospace; font-size:0.85rem;">
-                        <div><strong>7+</strong> Active Projects</div>
+                        <div><strong>10+</strong> Active Projects</div>
                         <div><strong>Web &amp; Kotlin</strong> Focus</div>
                         <div><strong>Vidlyra</strong> Founder</div>
                     </div>
@@ -116,7 +116,7 @@
 
                         <p>
                             I'm a developer and creative builder from Tiruppur, Tamil Nadu, India.
-                            I enjoy turning ideas into working products—from responsive websites and AI writing tools to native Android apps built with Kotlin and Jetpack Compose[cite: p13n-ltm].
+                            I enjoy turning ideas into working products—from responsive websites and AI writing tools to native Android apps built with Kotlin and Jetpack Compose.
                         </p>
 
                         <p>
@@ -149,7 +149,7 @@
                     <div class="learning-card">
                         <small class="tag">MOBILE</small>
                         <h3>🤖 Kotlin &amp; Compose</h3>
-                        <p>Building native Android apps like LYRA, REX, and HARVI MAP.</p>
+                        <p>Building native Android apps like LYRA, REX, HARVI MAP, and CareBot.</p>
                     </div>
 
                     <div class="learning-card">
@@ -216,6 +216,30 @@
                         <p class="project-tech"><code>Kotlin</code> <code>Android</code> <code>Gemini API</code></p>
                     </article>
 
+                    <article class="project-card" data-category="android ai">
+                        <h3>🤖 CareBot</h3>
+                        <p>
+                            Personal Android companion app with Room persistence, daily check-ins, anchor/defer task handling, and offline fallback via OfflineCareBrain.
+                        </p>
+                        <p class="project-tech"><code>Kotlin</code> <code>Jetpack Compose</code> <code>Room</code></p>
+                    </article>
+
+                    <article class="project-card" data-category="android">
+                        <h3>💬 Vidlyra Chat</h3>
+                        <p>
+                            Real-time Android chat and calling application powered by Supabase, Firebase Cloud Messaging (FCM), and WebRTC with native BroadcastReceiver call handling.
+                        </p>
+                        <p class="project-tech"><code>Supabase</code> <code>WebRTC</code> <code>FCM</code></p>
+                    </article>
+
+                    <article class="project-card" data-category="android">
+                        <h3>🏃 Zaara Fitness App</h3>
+                        <p>
+                            A dedicated fitness tracking application designed to log workouts, monitor daily activity, and support consistent training goals.
+                        </p>
+                        <p class="project-tech"><code>Fitness</code> <code>Mobile App</code></p>
+                    </article>
+
                     <article class="project-card" data-category="android">
                         <h3>🎧 REX Media Player</h3>
                         <p>
@@ -276,10 +300,48 @@
 
     </div>
 
+    <!-- Care Bot Widget -->
+    <div id="care-bot" aria-live="polite">
+        <button id="care-bot-toggle" aria-label="Open Care Bot Assistant">
+            💬
+        </button>
+
+        <div id="care-bot-window" class="hidden" role="dialog" aria-label="Alwin's Digital Assistant">
+            <div class="bot-header">
+                <div>
+                    <span class="bot-dot"></span>
+                    <strong>ALWIN // CARE BOT</strong>
+                </div>
+                <button id="care-bot-close" aria-label="Close Chat">✕</button>
+            </div>
+
+            <div id="care-bot-messages"></div>
+
+            <div class="bot-quick-replies">
+                <button data-q="projects">Projects</button>
+                <button data-q="skills">Tech Stack</button>
+                <button data-q="vidlyra">Vidlyra</button>
+                <button data-q="contact">Contact</button>
+            </div>
+
+            <form id="care-bot-form">
+                <input
+                    type="text"
+                    id="care-bot-input"
+                    placeholder="Ask about Alwin, apps, or contact..."
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" aria-label="Send Message">➤</button>
+            </form>
+        </div>
+    </div>
+
     <script src="js/main.js"></script>
     <script src="js/matrix.js"></script>
     <script src="js/cursor.js"></script>
     <script src="js/stars.js"></script>
+    <script src="js/bot.js"></script>
 </body>
 
 </html>
