@@ -2,23 +2,30 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alwin Dison R — Web & Android Developer, Founder of Vidlyra Story Works. Explore projects, anime storytelling, and digital experiments.">
+    <meta name="author" content="Alwin Dison R">
+    <meta property="og:title" content="Alwin Dison R | Digital Archive">
+    <meta property="og:description" content="Cyberpunk-inspired digital archive showcasing web development, Android apps, AI tools, and Vidlyra storytelling projects.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#05070D">
 
     <title>Alwin Dison R | Digital Archive</title>
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/glitch.css">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-
 </head>
 
 <body>
-    <canvas id="stars"></canvas>
+    <canvas id="stars" aria-hidden="true"></canvas>
+
     <!-- Boot Screen -->
-    <div id="boot-screen">
+    <div id="boot-screen" role="status" aria-live="polite">
         <pre id="boot-text"></pre>
     </div>
 
@@ -26,242 +33,246 @@
     <div id="portfolio">
 
         <!-- Matrix Background -->
-        <div class="noise"></div>
+        <div class="noise" aria-hidden="true"></div>
 
         <!-- Navigation -->
-        <nav class="navbar">
+        <header>
+            <nav class="navbar" aria-label="Main Navigation">
+                <a href="#home" class="logo">
+                    ALWIN<span>.</span>
+                </a>
 
-            <div class="logo">
-                ALWIN<span>.</span>
-            </div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#learning">Tech Stack</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#learning">Learning</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+        <main>
+            <!-- Hero -->
+            <section class="hero" id="home">
+                <div class="hero-left">
+                    <p class="status">● SYSTEM ONLINE // v2.0</p>
 
-        </nav>
+                    <h1 class="glitch" data-text="ALWIN DISON R">
+                        ALWIN DISON R
+                    </h1>
 
-        <!-- Hero -->
-        <section class="hero" id="home">
+                    <h2 class="typing">
+                        Web &amp; Android Developer | Creator of Vidlyra
+                    </h2>
 
-            <div class="hero-left">
-
-                <p class="status">● SYSTEM ONLINE</p>
-
-                <h1 class="glitch" data-text="ALWIN DISON R">
-                    ALWIN DISON R
-                </h1>
-
-                <h2 class="typing">
-                    Aspiring Website Developer
-                </h2>
-
-                <p class="subtitle">
-                    Learning Today. Building Tomorrow.
-                </p>
-
-                <p class="description">
-                    I build modern websites, learn new technologies, and create creative digital experiences through development, design, and storytelling.
-                </p>
-
-                <div class="buttons">
-
-                    <a href="#projects" class="btn">
-                        View Projects
-                    </a>
-
-                    <a href="#contact" class="btn secondary">
-                        Contact Me
-                    </a>
-
-                </div>
-
-            </div>
-
-            <div class="hero-right">
-
-                <div class="profile-frame">
-
-                    <img src="https://res.cloudinary.com/drbru5fat/image/upload/v1784437290/Alwin_12_v3r6rl.png" alt="Alwin Dison R">
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- About -->
-        <section id="about">
-
-            <div class="section-title">
-
-                <h2>ABOUT ME</h2>
-
-            </div>
-
-            <div class="about-content">
-
-                <div class="about-text">
-
-                    <h3>Hello, I'm Alwin 👋</h3>
-
-                    <p>
-                        I'm an aspiring website developer from Tiruppur, Tamil Nadu, India.
-                        I enjoy building websites, learning modern technologies, and creating
-                        digital experiences.
+                    <p class="subtitle">
+                        Learning Today. Building Tomorrow.
                     </p>
 
-                    <p>
-                        I founded <strong>VIDLYRA</strong>, where I create anime-inspired
-                        stories, creative designs, and digital projects while improving my
-                        development skills every day.
+                    <p class="description">
+                        I build fast web apps, native Android experiences, and AI-powered tools while crafting original anime-inspired stories under <strong>Vidlyra Story Works</strong>.
                     </p>
 
+                    <div class="buttons">
+                        <a href="#projects" class="btn">
+                            View Projects
+                        </a>
+
+                        <a href="#contact" class="btn secondary">
+                            Contact Me
+                        </a>
+                    </div>
+
+                    <!-- Mini Stats -->
+                    <div class="hero-stats" style="display:flex; gap:1.5rem; margin-top:2rem; flex-wrap:wrap; font-family:'JetBrains Mono', monospace; font-size:0.85rem;">
+                        <div><strong>7+</strong> Active Projects</div>
+                        <div><strong>Web &amp; Kotlin</strong> Focus</div>
+                        <div><strong>Vidlyra</strong> Founder</div>
+                    </div>
                 </div>
 
-            </div>
+                <div class="hero-right">
+                    <div class="profile-frame">
+                        <img
+                            src="https://res.cloudinary.com/drbru5fat/image/upload/v1784437290/Alwin_12_v3r6rl.png"
+                            alt="Portrait of Alwin Dison R"
+                            loading="eager"
+                        >
+                    </div>
+                </div>
+            </section>
 
-        </section>
-
-        <!-- Learning -->
-        <section id="learning">
-
-            <div class="section-title">
-
-                <h2>CURRENTLY LEARNING</h2>
-
-                <p>Learning by building real-world projects.</p>
-
-            </div>
-
-            <div class="learning-grid">
-
-                <div class="learning-card">
-                    <h3>🌐 HTML</h3>
-                    <p>Building semantic web pages.</p>
+            <!-- About -->
+            <section id="about">
+                <div class="section-title">
+                    <h2>ABOUT ME</h2>
+                    <p>Developer by code. Storyteller by vision.</p>
                 </div>
 
-                <div class="learning-card">
-                    <h3>🎨 CSS</h3>
-                    <p>Creating responsive layouts.</p>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Hello, I'm Alwin 👋</h3>
+
+                        <p>
+                            I'm a developer and creative builder from Tiruppur, Tamil Nadu, India.
+                            I enjoy turning ideas into working products—from responsive websites and AI writing tools to native Android apps built with Kotlin and Jetpack Compose[cite: p13n-ltm].
+                        </p>
+
+                        <p>
+                            I founded <strong>VIDLYRA</strong>, an independent storytelling brand where I create anime-inspired fantasy and sci-fi stories, light novels, trailers, and interactive web platforms while leveling up my engineering skills every day.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Learning / Tech Stack -->
+            <section id="learning">
+                <div class="section-title">
+                    <h2>TECH STACK &amp; LEARNING</h2>
+                    <p>Learning by shipping real-world projects.</p>
                 </div>
 
-                <div class="learning-card">
-                    <h3>⚡ JavaScript</h3>
-                    <p>Learning interactive websites.</p>
+                <div class="learning-grid">
+                    <div class="learning-card">
+                        <small class="tag">WEB</small>
+                        <h3>🌐 HTML &amp; CSS</h3>
+                        <p>Semantic layouts, responsive design, and cyberpunk UI styling.</p>
+                    </div>
+
+                    <div class="learning-card">
+                        <small class="tag">WEB</small>
+                        <h3>⚡ JavaScript</h3>
+                        <p>Interactive web apps, DOM animations, and REST API integrations.</p>
+                    </div>
+
+                    <div class="learning-card">
+                        <small class="tag">MOBILE</small>
+                        <h3>🤖 Kotlin &amp; Compose</h3>
+                        <p>Building native Android apps like LYRA, REX, and HARVI MAP.</p>
+                    </div>
+
+                    <div class="learning-card">
+                        <small class="tag">MOBILE</small>
+                        <h3>📱 Flutter</h3>
+                        <p>Exploring cross-platform mobile development.</p>
+                    </div>
+
+                    <div class="learning-card">
+                        <small class="tag">BACKEND</small>
+                        <h3>🔥 Firebase &amp; Supabase</h3>
+                        <p>Realtime databases, auth, FCM push notifications, and WebRTC.</p>
+                    </div>
+
+                    <div class="learning-card">
+                        <small class="tag">TOOLS</small>
+                        <h3>🛠 Git &amp; GitHub</h3>
+                        <p>Version control, branching, and GitHub Pages deployments.</p>
+                    </div>
+
+                    <div class="learning-card">
+                        <small class="tag">AI</small>
+                        <h3>🧠 Gemini API &amp; AI Tools</h3>
+                        <p>Voice assistants, API key rollover, and fast AI-assisted workflows.</p>
+                    </div>
+
+                    <div class="learning-card">
+                        <small class="tag">DESIGN</small>
+                        <h3>🎬 UI/UX &amp; Media</h3>
+                        <p>Consistent dark-theme branding and interactive storytelling interfaces.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Projects -->
+            <section id="projects">
+                <div class="section-title">
+                    <h2>PROJECTS</h2>
+                    <p>Selected builds across Web, Android, AI, and Storytelling.</p>
                 </div>
 
-                <div class="learning-card">
-                    <h3>📱 Flutter</h3>
-                    <p>Developing mobile apps.</p>
+                <div class="projects-grid">
+                    <article class="project-card" data-category="web">
+                        <h3>🏆 Vidlyra Universe Awards 2026</h3>
+                        <p>
+                            Public voting and jury awards platform featuring 6 sections, 11 award categories, eligibility rules, Hall of Fame, and localStorage persistence.
+                        </p>
+                        <p class="project-tech"><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
+                    </article>
+
+                    <article class="project-card" data-category="web ai">
+                        <h3>✍️ QuillFlow</h3>
+                        <p>
+                            Fast AI writing toolkit with Paraphraser modes, Grammar Checker, Summarizer, diff highlighting, and automatic Gemini API key rollover.
+                        </p>
+                        <p class="project-tech"><code>JavaScript</code> <code>Gemini API</code> <code>GitHub Pages</code></p>
+                    </article>
+
+                    <article class="project-card" data-category="android ai">
+                        <h3>🎙 LYRA Voice Assistant</h3>
+                        <p>
+                            Personal Android assistant with "Hey Lyra" wake-word detection, flashlight/app-launch controls, and streaming Gemini API responses.
+                        </p>
+                        <p class="project-tech"><code>Kotlin</code> <code>Android</code> <code>Gemini API</code></p>
+                    </article>
+
+                    <article class="project-card" data-category="android">
+                        <h3>🎧 REX Media Player</h3>
+                        <p>
+                            Native Android media player integrating Media3 ExoPlayer, LibVLC, NewPipeExtractor, and Google Cast support.
+                        </p>
+                        <p class="project-tech"><code>Kotlin</code> <code>Jetpack Compose</code> <code>ExoPlayer</code></p>
+                    </article>
+
+                    <article class="project-card" data-category="android">
+                        <h3>🗺 HARVI MAP</h3>
+                        <p>
+                            Location and walking navigation Android app built with Jetpack Compose and background notification tracking.
+                        </p>
+                        <p class="project-tech"><code>Kotlin</code> <code>Jetpack Compose</code></p>
+                    </article>
+
+                    <article class="project-card" data-category="creative">
+                        <h3>🌸 When Sakura Meets the Storm</h3>
+                        <p>
+                            An original anime-inspired story under Vidlyra blending mystery, fantasy, and adventure.
+                        </p>
+                        <p class="project-tech"><code>Storytelling</code> <code>Vidlyra</code></p>
+                    </article>
+
+                    <article class="project-card" data-category="web">
+                        <h3>💻 Digital Archive Portfolio</h3>
+                        <p>
+                            This cyberpunk-inspired personal archive with glitch typography, starfield canvas, and interactive animations.
+                        </p>
+                        <p class="project-tech"><code>HTML</code> <code>CSS</code> <code>Canvas JS</code></p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <section id="contact">
+                <div class="section-title">
+                    <h2>CONTACT</h2>
+                    <p>Let's build something cool together.</p>
                 </div>
 
-                <div class="learning-card">
-                    <h3>🔥 Firebase</h3>
-                    <p>Exploring backend services.</p>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p><strong>Name:</strong> Alwin Dison R</p>
+                        <p><strong>Email:</strong> <a href="mailto:allwina060@gmail.com">allwina060@gmail.com</a></p>
+                        <p><strong>Location:</strong> Tiruppur, Tamil Nadu, India</p>
+                        <p><strong>GitHub:</strong> <a href="https://github.com/Akshadow143" target="_blank" rel="noopener noreferrer">github.com/Akshadow143</a></p>
+                        <p><strong>LinkedIn:</strong> Coming Soon</p>
+                    </div>
                 </div>
+            </section>
+        </main>
 
-                <div class="learning-card">
-                    <h3>🛠 Git & GitHub</h3>
-                    <p>Managing projects with version control.</p>
-                </div>
-
-                <div class="learning-card">
-                    <h3>🤖 AI Tools</h3>
-                    <p>Using AI to improve creativity and productivity.</p>
-                </div>
-
-                <div class="learning-card">
-                    <h3>🎬 UI Design</h3>
-                    <p>Learning modern interface design.</p>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Projects -->
-        <section id="projects">
-
-            <div class="section-title">
-
-                <h2>PROJECTS</h2>
-
-                <p>Projects I've created while learning.</p>
-
-            </div>
-
-            <div class="projects-grid">
-
-                <div class="project-card">
-
-                    <h3>🎬 Vidlyra</h3>
-
-                    <p>
-                        A creative platform focused on anime storytelling,
-                        design, and digital experiences.
-                    </p>
-
-                </div>
-
-                <div class="project-card">
-
-                    <h3>🌸 When Sakura Meets the Storm</h3>
-
-                    <p>
-                        An original anime story blending mystery,
-                        fantasy, and adventure.
-                    </p>
-
-                </div>
-
-                <div class="project-card">
-
-                    <h3>💻 Digital Archive Portfolio</h3>
-
-                    <p>
-                        A cyberpunk-inspired portfolio website with glitch
-                        effects and interactive animations.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Contact -->
-        <section id="contact">
-
-            <div class="section-title">
-
-                <h2>CONTACT</h2>
-
-            </div>
-
-            <div class="about-content">
-
-                <div class="about-text">
-
-                    <p><strong>Name:</strong> Alwin Dison R</p>
-
-                    <p><strong>Email:</strong> allwina060@gmail.com</p>
-
-                    <p><strong>Location:</strong> Tiruppur, Tamil Nadu, India</p>
-
-                    <p><strong>GitHub:</strong> Coming Soon</p>
-
-                    <p><strong>LinkedIn:</strong> Coming Soon</p>
-
-                </div>
-
-            </div>
-
-        </section>
+        <!-- Footer -->
+        <footer style="text-align:center; padding:2rem 1rem; opacity:0.75; font-family:'JetBrains Mono', monospace; font-size:0.8rem;">
+            <p>© 2026 Alwin Dison R • Built under Vidlyra Story Works</p>
+        </footer>
 
     </div>
 
